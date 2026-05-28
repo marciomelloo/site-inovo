@@ -1,0 +1,3 @@
+- [x] Ajustar CSS de `.service-image` para preencher melhor as colunas
+- [x] Remover fundo/padding que cria bordas visuais nas fotos
+- [x] Revisar conclusão das alterações
