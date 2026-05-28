@@ -8,65 +8,75 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <link rel="icon" type="image/png" href="./favicon-inovo-white.png" />
+  <link rel="alternate icon" type="image/png" href="./LOGO-INOV-fundo-ransparente.png" />
+  <link rel="apple-touch-icon" href="./LOGO-INOV-fundo-ransparente.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{
-      --bg:#0a0014;
-      --card:#140022;
-      --line:#ff5d8f;
-      --text:#f8f4ff;
-      --muted:#ff9ab8;
-      --primary:#7b2cff;
-      --primary-2:#ff5d8f;
-      --accent:#39ff14;
-      --success:#39ff14;
-      --radius:16px;
-      --shadow:0 10px 24px rgba(17,24,39,.08);
+      --bg:#0f1115;
+      --surface:#141821;
+      --card:#181d27;
+      --line:#2d3542;
+      --text:#f6f8fb;
+      --muted:#b6c0ce;
+      --primary:#2f80ed;
+      --primary-2:#26c6a3;
+      --accent:#26c6a3;
+      --success:#26c6a3;
+      --radius:14px;
+      --shadow:0 16px 38px rgba(0,0,0,.22);
       --max:1100px;
     }
     *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
     html,body{margin:0;padding:0;font-family:'Inter',sans-serif;background:var(--bg);color:var(--text)}
+    body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
     a{text-decoration:none;color:inherit}
     .container{width:min(var(--max),92%);margin-inline:auto}
     header{
-      position:sticky;top:0;z-index:40;background:rgba(10,0,20,.92);
-      backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+      position:sticky;top:0;z-index:40;background:rgba(15,17,21,.94);
+      backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
     }
-    .nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0}
     .logo{display:flex;align-items:center;gap:10px;font-weight:800}
     .logo img{
-      height:170px;
+      height:94px;
       width:auto;
       display:block;
     }
-    .nav-links{display:flex;gap:18px;color:var(--muted);font-weight:600}
+    .nav-links{display:flex;gap:18px;color:var(--muted);font-weight:600;font-size:.95rem}
+    .nav-links a{transition:color .2s ease}
+    .nav-links a:hover{color:var(--text)}
     .hero{
-      padding:72px 0;
-      background:linear-gradient(180deg,#1a0030 0%,#0a0014 100%);
+      padding:68px 0 54px;
+      background:linear-gradient(180deg,#171b25 0%,#0f1115 100%);
     }
     .tag{
       display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;
-      border:1px solid var(--line);background:#1a0030;color:var(--muted);font-size:.9rem
+      border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:.9rem
     }
     .dot{width:8px;height:8px;border-radius:50%;background:var(--success)}
-    h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.15;margin:14px 0}
+    h1{font-size:clamp(2rem,4vw,3.15rem);line-height:1.12;margin:14px 0;letter-spacing:0;max-width:780px}
     p{color:var(--muted);line-height:1.7}
+    .hero > .container > p{max-width:720px;font-size:1.05rem}
     .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
     .btn{
-      display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;
+      display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;
       border:1px solid transparent;font-weight:700;cursor:pointer;transition:.2s ease;
     }
     .btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;box-shadow:var(--shadow)}
     .btn-primary:hover{transform:translateY(-1px)}
-    .btn-ghost{border-color:var(--line);background:#140022;color:var(--text)}
+    .btn-ghost{border-color:var(--line);background:var(--surface);color:var(--text)}
+    .btn-ghost:hover{border-color:#465363;background:#1b202b}
     .grid{
       display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px
     }
     .card{
       background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-      padding:20px;box-shadow:var(--shadow)
+      padding:18px;box-shadow:var(--shadow)
     }
     .card h3{margin:0 0 8px;font-size:1.05rem}
     .service-image{
@@ -74,14 +84,14 @@
       height:220px;
       object-fit:cover;
       object-position:center;
-      border-radius:12px;
+      border-radius:10px;
       border:1px solid var(--line);
       margin-bottom:14px;
       display:block;
       background:transparent;
       padding:0;
     }
-    .location,.pricing,.reviews{padding:10px 0 48px}
+    .location,.pricing,.reviews{padding:22px 0 52px}
     .section-title{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 10px}
     .section-subtitle{margin:0 0 18px}
     .table-wrap{
@@ -99,11 +109,11 @@
     th,td{
       padding:14px 16px;
       text-align:left;
-      border-bottom:1px solid rgba(255,93,143,.25);
+      border-bottom:1px solid rgba(182,192,206,.16);
     }
     th{
       color:#fff;
-      background:#1a0030;
+      background:var(--surface);
       font-size:.92rem;
       letter-spacing:.02em;
     }
@@ -144,7 +154,7 @@
       padding:8px 12px;
       border-radius:999px;
       border:1px solid var(--line);
-      background:#1a0030;
+      background:var(--surface);
       color:#fff;
       font-weight:700;
     }
@@ -164,13 +174,14 @@
     }
     .map-wrap iframe{width:100%;height:360px;border:0;display:block}
     .location-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
-    footer{padding:28px 0 42px;color:var(--muted)}
+    footer{padding:28px 0 42px;color:var(--muted);border-top:1px solid var(--line)}
     @media (max-width:900px){
       .grid,.reviews-grid,.reviews-grid.more{grid-template-columns:1fr}
       .nav-links{display:none}
-      .logo img{height:120px}
+      .logo img{height:76px}
       .map-wrap iframe{height:300px}
       th,td{padding:12px}
+      .hero{padding:46px 0 38px}
     }
   </style>
 </head>
